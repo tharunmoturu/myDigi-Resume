@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tharun's Digital Resume</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container">
+<a class="navbar-brand">Tharun's Resume</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Sections</a>
+<ul class="dropdown-menu">
+<li><a class="dropdown-item" href="#skills">Skills</a></li>
+<li><a class="dropdown-item" href="#projects">Projects</a></li>
+<li><a class="dropdown-item" href="#contact">Contact</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="container text-center mt-5">
+<h1 class="display-4 fw-bold">Hi, I'm Tharun</h1>
+<p class="lead">Full Stack Developer | AI Enthusiast | Future Entrepreneur</p>
+
+<button class="btn btn-primary me-2">
+<i class="bi bi-person-lines-fill"></i> View Resume
+</button>
+
+<button class="btn btn-outline-dark">
+<i class="bi bi-envelope"></i> Contact Me
+</button>
+</section>
+
+<!-- ABOUT -->
+<section class="container mt-5">
+<div class="row align-items-center">
+
+<div class="col-12 col-md-6 text-center mb-4">
+<img src="images/profile.jpeg" class="img-fluid rounded">
+</div>
+
+<div class="col-12 col-md-6">
+<h2>About Me</h2>
+
+<p>
+I'm Tharun, a Computer Science Engineering student passionate about
+Full Stack Development and building real-world applications.
+</p>
+
+<p>
+I have worked on projects like Smart Expense Tracker using MERN Stack,
+where users can manage expenses and track financial data efficiently.
+I am also exploring AI-based systems and automation.
+</p>
+
+<button class="btn btn-success">
+<i class="bi bi-download"></i> Download Resume
+</button>
+</div>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="container mt-5">
+<h2 class="text-center mb-4">My Skills</h2>
+
+<div class="row">
+
+<div class="col-12 col-md-6">
+<h5>HTML</h5>
+<div class="progress mb-3">
+<div class="progress-bar bg-success" style="width: 90%">90%</div>
+</div>
+
+<h5>CSS</h5>
+<div class="progress mb-3">
+<div class="progress-bar bg-info" style="width: 80%">80%</div>
+</div>
+
+<h5>JavaScript</h5>
+<div class="progress mb-3">
+<div class="progress-bar bg-warning" style="width: 75%">75%</div>
+</div>
+</div>
+
+<div class="col-12 col-md-6">
+<h5>Technologies</h5>
+
+<span class="badge bg-primary m-1">React</span>
+<span class="badge bg-success m-1">Node.js</span>
+<span class="badge bg-dark m-1">MongoDB</span>
+<span class="badge bg-warning text-dark m-1">Python</span>
+<span class="badge bg-info text-dark m-1">AI/ML</span>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="container mt-5">
+<h2 class="text-center mb-4">My Projects</h2>
+
+<div class="row g-4">
+
+<!-- Smart Expense Tracker -->
+<div class="col-12 col-md-6 col-lg-4">
+<div class="card h-100 shadow">
+<img src="images/project1.png" class="card-img-top img-fluid">
+<div class="card-body">
+<h5>Smart Expense Tracker</h5>
+<p>
+A MERN stack app to track expenses, categorize spending,
+and manage financial data efficiently.
+</p>
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#projectModal">View</button>
+</div>
+</div>
+</div>
+
+<!-- Employee System -->
+<div class="col-12 col-md-6 col-lg-4">
+<div class="card h-100 shadow">
+<img src="images/project2.png" class="card-img-top img-fluid">
+<div class="card-body">
+<h5>Employee Management System</h5>
+<p>Manages employee data, payroll, and attendance.</p>
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#projectModal">View</button>
+</div>
+</div>
+</div>
+
+<!-- OCR System -->
+<div class="col-12 col-md-6 col-lg-4">
+<div class="card h-100 shadow">
+<img src="images/project3.png" class="card-img-top img-fluid">
+<div class="card-body">
+<h5>Receipt OCR Expense System</h5>
+<p>Extracts data from bills using OCR and auto-adds expenses.</p>
+<button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#projectModal">View</button>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- MODAL -->
+<div class="modal fade" id="projectModal">
+<div class="modal-dialog">
+<div class="modal-content">
+<div class="modal-header">
+<h5>Project Details</h5>
+<button class="btn-close" data-bs-dismiss="modal"></button>
+</div>
+
+<div class="modal-body">
+<ul>
+<li>Tracks income & expenses</li>
+<li>Uses MongoDB database</li>
+<li>REST API integration</li>
+<li>Future AI-based insights</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+
+<!-- EDUCATION -->
+<section class="container mt-5">
+<h2 class="text-center mb-4">Education & Experience</h2>
+
+<div class="row">
+
+<div class="col-md-6">
+<h4>Education</h4>
+<table class="table table-bordered">
+<tr><th>Year</th><th>Degree</th><th>Institute</th></tr>
+<tr><td>2023 - Present</td><td>B.Tech CSE</td><td>Your College</td></tr>
+<tr><td>2021 - 2023</td><td>Intermediate</td><td>Your College</td></tr>
+</table>
+</div>
+
+<div class="col-md-6">
+<h4>Experience</h4>
+<ul class="list-group">
+<li class="list-group-item">💻 Full Stack Developer (MERN)</li>
+<li class="list-group-item">💰 Built Smart Expense Tracker</li>
+<li class="list-group-item">🤖 AI/ML Enthusiast</li>
+</ul>
+</div>
+
+</div>
+</section>
+
+<!-- CAROUSEL -->
+<div id="carouselExample" class="carousel slide mt-5 container">
+<div class="carousel-inner">
+<div class="carousel-item active">
+<img src="images/gallery1.webp" class="d-block w-100">
+</div>
+<div class="carousel-item">
+<img src="images/gallery2.webp" class="d-block w-100">
+</div>
+</div>
+</div>
+
+<!-- COLLAPSE -->
+<div class="container mt-5 text-center">
+<button class="btn btn-warning" data-bs-toggle="collapse" data-bs-target="#demo">Show More</button>
+<div id="demo" class="collapse mt-3">
+I love building real-world scalable applications.
+</div>
+</div>
+
+<!-- CONTACT -->
+<section id="contact" class="container mt-5">
+<h2 class="text-center mb-4">Contact Me</h2>
+
+<form>
+<input type="text" class="form-control mb-2" placeholder="Name">
+<input type="email" class="form-control mb-2 is-valid" placeholder="Email">
+<input type="password" class="form-control mb-2" placeholder="Password">
+<textarea class="form-control mb-2"></textarea>
+
+<select class="form-select mb-2">
+<option>General</option>
+<option>Job</option>
+</select>
+
+<div>
+<input type="radio" name="g"> Male
+<input type="radio" name="g"> Female
+</div>
+
+<div>
+<input type="checkbox"> Agree Terms
+</div>
+
+<div class="input-group mt-2">
+<span class="input-group-text">@</span>
+<input type="text" class="form-control">
+</div>
+
+<button class="btn btn-success mt-2">Submit</button>
+</form>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white text-center p-3 mt-5">
+<i class="bi bi-facebook"></i>
+<i class="bi bi-instagram"></i>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
